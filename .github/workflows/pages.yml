@@ -15,13 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: pnpm/setup@v1
+      - uses: pnpm/setup@v3
         with:
-          version: 11
+          version: 12
+          runtime: node@26
           cache: true
-      - uses: actions/setup-node@v7
-        with:
-          node-version: '24'
       - name: Install dependencies
         run: |
           if [ -f pnpm-lock.yaml ]; then
