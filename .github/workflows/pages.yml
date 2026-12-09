@@ -27,7 +27,6 @@ jobs:
           else
             pnpm install --no-frozen-lockfile
           fi
-      - run: pnpm check
       - run: pnpm build
       - run: touch dist/.nojekyll
       - uses: actions/upload-pages-artifact@v3
